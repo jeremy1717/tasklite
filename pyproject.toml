@@ -29,7 +29,7 @@ classifiers = [
 dependencies = []
 
 [project.optional-dependencies]
-dev = ["pytest>=7"]
+dev = ["pytest>=9.2.0"]
 
 [project.scripts]
 tasklite = "tasklite.cli:main"
