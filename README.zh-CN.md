@@ -1,7 +1,7 @@
 # tasklite
 
 [![CI](https://github.com/jeremy1717/tasklite/actions/workflows/ci.yml/badge.svg)](https://github.com/jeremy1717/tasklite/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 > 极简、零依赖的命令行待办事项管理工具。
@@ -12,7 +12,7 @@
 
 ## 特性
 
-- **零依赖**：只用 Python 标准库，装有 Python 3.9 及以上版本即可运行。
+- **零依赖**：只用 Python 标准库，装有 Python 3.10 及以上版本即可运行。
 - **命令简单**：`add`、`list`、`done`、`reopen`、`remove`、`clear`。
 - **优先级与筛选**：支持 `low` / `medium` / `high` 三档优先级，可按状态或优先级筛选。
 - **对脚本友好**：`list --json` 输出机器可读的 JSON，退出码含义清晰。
@@ -36,7 +36,7 @@ python -m pip install -e .
 python -m tasklite --help
 ```
 
-环境要求：Python 3.9 或更高版本。
+环境要求：Python 3.10 或更高版本。
 
 ## 快速开始
 

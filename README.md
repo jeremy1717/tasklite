@@ -1,7 +1,7 @@
 # tasklite
 
 [![CI](https://github.com/jeremy1717/tasklite/actions/workflows/ci.yml/badge.svg)](https://github.com/jeremy1717/tasklite/actions/workflows/ci.yml)
-[![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 > A tiny, zero-dependency command-line task manager.
@@ -14,7 +14,7 @@ dependencies.
 
 ## Features
 
-- **Zero dependencies** — pure Python standard library; runs anywhere Python 3.9+ is available.
+- **Zero dependencies** — pure Python standard library; runs anywhere Python 3.10+ is available.
 - **Simple commands** — `add`, `list`, `done`, `reopen`, `remove`, `clear`.
 - **Priorities and filters** — `low` / `medium` / `high`, filter by status or priority.
 - **Script friendly** — `list --json` for machine-readable output and meaningful exit codes.
@@ -38,7 +38,7 @@ Or run it straight from a clone without installing anything:
 python -m tasklite --help
 ```
 
-Requirements: Python 3.9 or newer.
+Requirements: Python 3.10 or newer.
 
 ## Quick start
 

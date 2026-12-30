@@ -13,7 +13,7 @@ bug reports, documentation fixes, new features and tests — are welcome.
 
 ## Development setup
 
-tasklite supports Python 3.9 and newer and has **no runtime dependencies**.
+tasklite supports Python 3.10 and newer and has **no runtime dependencies**.
 
 ```bash
 git clone https://github.com/jeremy1717/tasklite.git
