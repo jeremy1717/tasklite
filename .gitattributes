@@ -1,0 +1,23 @@
+# Normalise line endings in the repository: LF everywhere, CRLF for Windows scripts.
+* text=auto eol=lf
+
+*.py text
+*.md text
+*.toml text
+*.yml text
+*.yaml text
+*.json text
+*.cfg text
+*.ini text
+*.txt text
+*.ps1 text
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary
